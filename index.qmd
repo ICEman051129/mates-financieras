@@ -1,0 +1,37 @@
+---
+title: "index"
+author: "Mikel Augusto Marin Rodriguez"
+format: html
+---
+
+#Ejercicos de interes simple
+
+El archivo html se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/INTERES_SIMPLE/FuncionesDeInteresSimple.html)
+
+El archivo pdf se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/INTERES_SIMPLE/FuncionesDeInteresSimple.pdf)
+
+El archivo qmd se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/INTERES_SIMPLE/FuncionesDeInteresSimple.qmd)
+
+#Presentación cetes
+
+El archivo html se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/PRESENTACION_CETES/ExpoCETES.html)
+
+#Ejercicios de interes compuesto
+
+El archivo html se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/INTERES_COMPUESTO/FuncionesDeInteresCompuesto.html)
+
+El archivo qmd se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/INTERES_COMPUESTO/FuncionesDeInteresCompuesto.qmd)
+
+El archivo pdf se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/INTERES_COMPUESTO/FuncionesDeInteresCompuesto.html.pdf)
+
+#Presentación tablas de depreciación
+
+El archivo html se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/PRESENTACION_TABLAS_DE_DEPRECIACION/Expotablasdedepreciacion.html)
+
+#Ejercicos anualidades convencionales
+
+El archivo html se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/ANUALIDADES_CONVENCIONALES/FuncionesAnualidadesC.html)
+
+El archivo qmd se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/ANUALIDADES_CONVENCIONALES/FuncionesAnualidadesC.qmd)
+
+El archivo pdf se encuentra en el siguiente [link](https://iceman051129.github.io/mates-financieras/ANUALIDADES_CONVENCIONALES/FuncionesAnualidadesC.pdf)
